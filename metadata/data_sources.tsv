@@ -1,0 +1,5 @@
+source	item	version_or_file	url	licence	use
+PhysioNet	Minute level step counts and physical activity data from NHANES 2011-2014	v1.0.3 (subject-info.csv; csv/nhanes_1440_{scsslsteps,PAXPREDM,PAXFLGSM,troianowear,vsrevsteps,PAXMTSM}.csv.xz)	https://physionet.org/content/minute-level-step-count-nhanes/1.0.3/	CC0 1.0	minute steps, wear prediction, quality flags, survey design
+CDC NCHS	NHANES 2011-2012 DEMO_G BMX_G HSQ_G PAQ_G PAXHD_G	xpt	https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/	public domain	demographics, income, BMI, self-rated health, device status
+CDC NCHS	NHANES 2013-2014 DEMO_H BMX_H HSQ_H PAQ_H PAXHD_H	xpt	https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/	public domain	as above
+CDC NCHS	NHANES 2005-2006 PAXRAW_D DEMO_D BMX_D	paxraw_d.zip, xpt	https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/	public domain	external hip-worn device data with minute steps
